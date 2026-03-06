@@ -1,0 +1,157 @@
+.HomePage {
+  width: 70%;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.HomePage--dispatcher {
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.HomePage--input {
+  border-radius: 12px;
+  border: 1px solid #e0e0e0;
+  height: 50px;
+  font-size: 16px;
+  outline: none;
+  padding: 0 20px;
+  flex: 2;
+  min-width: 200px;
+}
+
+.HomePage--input--name {
+  flex: 1;
+  min-width: 150px;
+}
+
+.HomePage--input:focus {
+  border-color: #0d6efd;
+}
+
+.HomePage--button {
+  border: 0;
+  border-radius: 12px;
+  background: rgba(0, 0, 0, 0.04);
+  color: rgba(0, 0, 0, 0.3);
+  font: normal 500 16px "Helvetica Neue", sans-serif;
+  height: 50px;
+  padding: 0 24px;
+  white-space: nowrap;
+  cursor: not-allowed;
+  transition: background 0.3s, color 0.3s;
+}
+
+.HomePage--button--active {
+  background: #0d6efd;
+  color: #fff;
+  cursor: pointer;
+}
+
+/* Calendar auto-join section */
+.HomePage--calendar {
+  width: 100%;
+}
+
+.HomePage--calendar-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.HomePage--calendar-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.HomePage--calendar-status {
+  font-weight: 500;
+  font-size: 15px;
+  color: #212529;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.HomePage--calendar-email {
+  font-size: 13px;
+  color: #666;
+}
+
+.HomePage--calendar-hint {
+  font-size: 13px;
+  color: #999;
+}
+
+.HomePage--calendar-setting {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+  font-size: 13px;
+  color: #333;
+}
+
+.HomePage--calendar-keywords {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.HomePage--calendar-kw-label {
+  font-size: 12px;
+  color: #666;
+  font-weight: 500;
+}
+
+.HomePage--calendar-kw-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.HomePage--calendar-kw-add {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+/* Open roles section */
+.HomePage--jobs {
+  width: 100%;
+}
+
+.HomePage--jobs-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.HomePage--job-tag {
+  font-size: 11px;
+  padding: 2px 8px;
+}
+
+.HomePage--jobs-hint {
+  font-size: 12px;
+  color: #999;
+  margin-top: 8px;
+}
+
+.HomePage--meetings {
+  width: 100%;
+}
+
+.HomePage--meetings-title {
+  color: #212529;
+  font-size: 22px;
+  font-weight: 500;
+  margin-bottom: 16px;
+}

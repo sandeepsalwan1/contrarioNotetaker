@@ -1,5 +1,5 @@
 {
-  "name": "zoom_test_app",
+  "name": "contrario-bot-server",
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
@@ -15,6 +15,7 @@
     "cors": "^2.8.5",
     "dotenv": "^16.4.5",
     "express": "^4.19.2",
+    "googleapis": "^171.4.0",
     "openai": "^4.52.7"
   }
 }

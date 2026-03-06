@@ -2,6 +2,7 @@ const dotenv = require("dotenv");
 
 dotenv.config();
 
+// Core API keys -- required for the app to start
 const requiredEnvVars = ["RECALL_API_KEY", "RECALL_REGION", "OPENAI_API_KEY"];
 
 const validateEnvVars = (vars) => {
@@ -18,5 +19,10 @@ validateEnvVars(requiredEnvVars);
 module.exports = {
   recallApiKey: process.env.RECALL_API_KEY,
   recallRegion: process.env.RECALL_REGION,
-  openAiApiKey: process.env.OPENAI_API_KEY,
+  openaiApiKey: process.env.OPENAI_API_KEY,
+
+  // Google Calendar OAuth -- optional, needed for Phase 2 calendar auto-join
+  googleClientId: process.env.GOOGLE_CLIENT_ID || "",
+  googleClientSecret: process.env.GOOGLE_CLIENT_SECRET || "",
+  googleRedirectUri: process.env.GOOGLE_REDIRECT_URI || "http://localhost:3000/api/calendar/callback",
 };

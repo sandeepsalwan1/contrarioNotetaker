@@ -1,12 +1,14 @@
+import { useNavigate } from "react-router-dom";
 import "./Header.css";
 
 const Header = () => {
+  const navigate = useNavigate();
+
   return (
-    <div className="Header">
-      <h1 className="Header--heading">Get action items from your meeting</h1>
+    <div className="Header" onClick={() => navigate("/")} style={{ cursor: "pointer" }}>
+      <h1 className="Header--heading">Contrario Notetaker</h1>
       <p className="Header--subheading">
-        Enter your current meeting link and get a list of action items at the
-        end of your meeting.
+        AI-powered interview notetaker for recruiters
       </p>
     </div>
   );

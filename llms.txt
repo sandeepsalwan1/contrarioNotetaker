@@ -1,0 +1,262 @@
+# Recall.ai Documentation
+
+## Guides
+- [API v1.11: Release Notes](https://docs.recall.ai/docs/api-v111-release-notes.md)
+- [Verifying webhooks, websockets and callback requests from Recall.ai](https://docs.recall.ai/docs/authenticating-requests-from-recallai.md): Verify any request sent from Recall.ai
+- [Billing Management](https://docs.recall.ai/docs/billing-faq.md)
+- [Tracking and Calculating Usage](https://docs.recall.ai/docs/calculating-usage.md): How usage is calculated and how to create billing reports
+- [Custom Metadata](https://docs.recall.ai/docs/custom-metadata.md): Attach custom metadata to Recall resources
+- [Download Schemas](https://docs.recall.ai/docs/download-schemas.md): Schema for responses from media download urls
+- [Managing Users & Environments](https://docs.recall.ai/docs/environments.md): Manage your team and separate environments via Workspaces.
+- [Explorer Dashboard](https://docs.recall.ai/docs/explorer-dashboard.md): Explore your API resources visually
+- [Getting Started with Recall.ai](https://docs.recall.ai/docs/getting-started.md): Record meetings, stream audio and video, generate transcripts, and so much more.
+- [How to Get Support](https://docs.recall.ai/docs/how-to-get-support.md)
+- [Local Webhook Development](https://docs.recall.ai/docs/local-webhook-development.md): Start receiving webhook events locally for development.
+- [Meeting Platforms](https://docs.recall.ai/docs/meeting-platforms.md): Meeting Platform overview
+- [Real-Time Endpoints](https://docs.recall.ai/docs/real-time-endpoints.md)
+- [Real-Time Event Payloads](https://docs.recall.ai/docs/real-time-event-payloads.md)
+- [Real-Time Webhook Endpoints](https://docs.recall.ai/docs/real-time-webhook-endpoints.md)
+- [Real-Time Websocket Endpoints](https://docs.recall.ai/docs/real-time-websocket-endpoints.md): Receive recording data and events in real-time via websockets
+- [Recordings and Media](https://docs.recall.ai/docs/recordings-and-media.md): Capture audio, video, transcripts, and more.
+- [Recording Webhooks](https://docs.recall.ai/docs/recording-webhooks.md)
+- [Regions and Base URLs](https://docs.recall.ai/docs/regions.md)
+- [Receiving Chat Messages](https://docs.recall.ai/docs/receiving-chat-messages.md)
+- [Sending Chat Messages](https://docs.recall.ai/docs/sending-chat-messages.md)
+- [Meeting Metadata](https://docs.recall.ai/docs/meeting-metadata.md)
+- [Meeting Participant Emails](https://docs.recall.ai/docs/meeting-participant-emails.md): Get emails for the participants in a meeting with bots
+- [Meeting Participants & Events](https://docs.recall.ai/docs/meeting-participants-events.md)
+- [Output Speech/Audio from the Bot](https://docs.recall.ai/docs/output-audio-in-meetings.md): Make a bot speak or play audio into the meeting.
+- [Outputting Images/Video From a Bot's Camera/Screenshare](https://docs.recall.ai/docs/output-video-in-meetings.md): Output an image or video for your bot to customize the experience.
+- [How to get Mixed Audio MP3 (Async)](https://docs.recall.ai/docs/how-to-get-mixed-audio-async.md): Produce mixed audio file for the recording after it is complete.
+- [How to get Mixed Audio Stream (real-time)](https://docs.recall.ai/docs/how-to-get-mixed-audio-real-time.md): Receive real-time mixed raw audio data
+- [How to get Mixed Video + Audio MP4 (Async)](https://docs.recall.ai/docs/how-to-get-mixed-video-mp4.md)
+- [How to get Separate Audio per Participant (Async)](https://docs.recall.ai/docs/how-to-get-separate-audio-per-participant-async.md): Produce separate audio files for each participant after the recording is complete.
+- [How to get Separate Audio per Participant (Realtime)](https://docs.recall.ai/docs/how-to-get-separate-audio-per-participant-realtime.md): Receive audio data for each participant in realtime over websocket
+- [How to get Separate Videos per Participant (Async)](https://docs.recall.ai/docs/how-to-get-separate-videos-per-participant-async.md): Produce separate video files for each participant after the recording is complete.
+- [How to get Separate Videos per Participant (Realtime)](https://docs.recall.ai/docs/how-to-get-separate-videos-per-participant-realtime.md): Receive video data for each participant in realtime over websocket
+- [Bot Recording](https://docs.recall.ai/docs/receive-a-recording.md)
+- [Media Shortcuts](https://docs.recall.ai/docs/media-shortcuts.md)
+- [Recording Control](https://docs.recall.ai/docs/recording-control.md): Control when your bot records using the Pause/Resume and Start/Stop recording endpoints.
+- [How to get Mixed Video + Audio (Realtime)](https://docs.recall.ai/docs/stream-real-time-video-rtmp.md): Receive a real-time RTMP stream of the meeting (video + audio) from your bots.
+- [Signed-In Bots](https://docs.recall.ai/docs/signed-in-bots.md): Sign in your bots to an account before joining meetings.
+- [Send AI Agents to Meetings](https://docs.recall.ai/docs/stream-media.md): Use Recall.ai's Output Media API to create meeting bots that can listen and respond in real time
+- [Storage and Data Retention](https://docs.recall.ai/docs/storage-and-playback.md)
+- [Video Playback](https://docs.recall.ai/docs/video-playback.md)
+- [Calendar Integration FAQ](https://docs.recall.ai/docs/calendar-integration-faq.md): Calendar Integration FAQ
+- [Getting Started](https://docs.recall.ai/docs/calendar-integration.md): Integrate bots with your users' Google Calendar or Microsoft Outlook events.
+- [Calendar V1 FAQ](https://docs.recall.ai/docs/calendar-v1-faq.md): Calendar V1 FAQ
+- [Google Calendar](https://docs.recall.ai/docs/calendar-v1-google-calendar.md)
+- [Integration Guide](https://docs.recall.ai/docs/calendar-v1-integration-guide.md)
+- [Microsoft Outlook](https://docs.recall.ai/docs/calendar-v1-microsoft-outlook.md)
+- [Recording Preferences & Bot Deduplication](https://docs.recall.ai/docs/calendar-v1-recording-preferences.md): Calendar V1 recording preferences and bot deduplication
+- [Calendar Event Platform Data](https://docs.recall.ai/docs/calendar-event-platform-data.md): Calendar event platform data for Calendar V2 events.
+- [Calendar V2 FAQ](https://docs.recall.ai/docs/calendar-v2-faq.md): Calendar V2 FAQ
+- [Google Calendar](https://docs.recall.ai/docs/calendar-v2-google-calendar.md)
+- [Calendar V2 Integration Guide](https://docs.recall.ai/docs/calendar-v2-integration-guide.md): Integrate with your users' calendars to automate bot scheduling.
+- [Microsoft Outlook](https://docs.recall.ai/docs/calendar-v2-microsoft-outlook.md)
+- [Calendar V2 Webhooks](https://docs.recall.ai/docs/calendar-v2-webhooks.md): Calendar V2 Webhooks
+- [Scheduling Guide](https://docs.recall.ai/docs/scheduling-guide.md)
+- [Diarization](https://docs.recall.ai/docs/diarization.md): How to attribute speaker names to words in the transcript.
+- [Perfect Diarization](https://docs.recall.ai/docs/perfect-diarization.md)
+- [Multilingual Transcription](https://docs.recall.ai/docs/multilingual-transcription.md): Transcribing conversations with more than one spoken language
+- [Asynchronous Transcription](https://docs.recall.ai/docs/async-transcription.md)
+- [Bot Real-time Transcription](https://docs.recall.ai/docs/bot-real-time-transcription.md)
+- [Desktop Recording SDK Real-Time Transcription](https://docs.recall.ai/docs/desktop-recording-sdk-real-time-transcription.md)
+- [Real-Time Transcription](https://docs.recall.ai/docs/real-time-transcription.md)
+- [Transcription Best Practices](https://docs.recall.ai/docs/transcription-best-practices.md)
+- [Transcription FAQ](https://docs.recall.ai/docs/transcription-faq.md): Frequently asked questions about transcription.
+- [AWS Transcribe](https://docs.recall.ai/docs/aws-transcribe.md): How to set up AWS Transcribe with Recall.ai
+- [Google Cloud Speech To Text](https://docs.recall.ai/docs/google-cloud-speech-to-text.md)
+- [Third-Party Transcription](https://docs.recall.ai/docs/ai-transcription.md): Use one of Recall's AI transcription partners to generate meeting transcripts
+- [Meeting Caption Transcription](https://docs.recall.ai/docs/meeting-caption-transcription.md): Get transcripts based on meeting platforms' native captions.
+- [Recall.ai Transcription](https://docs.recall.ai/docs/recallai-transcription.md)
+- [Transcription Overview](https://docs.recall.ai/docs/transcription.md): Start generating transcripts for your recorded meetings.
+- [Desktop Recording SDK Event Types](https://docs.recall.ai/docs/desktop-recording-sdk-event-types.md)
+- [Desktop Recording SDK FAQ](https://docs.recall.ai/docs/desktop-recording-sdk-faq.md)
+- [Desktop Recording SDK Methods](https://docs.recall.ai/docs/desktop-recording-sdk-methods.md)
+- [Desktop Recording SDK Webhooks](https://docs.recall.ai/docs/desktop-recording-sdk-webhooks.md)
+- [Desktop Recording SDK Overview](https://docs.recall.ai/docs/desktop-sdk.md)
+- [Changelog](https://docs.recall.ai/docs/dsdk-changelog.md): Changelog for the Desktop Recording SDK
+- [Desktop Recording SDK Real-time Transcription](https://docs.recall.ai/docs/dsdk-realtime-transcription.md)
+- [MacOS Permissions](https://docs.recall.ai/docs/macos-permissions.md)
+- [Publishing Your App](https://docs.recall.ai/docs/publishing-your-app.md)
+- [Desktop Recording SDK  Adhoc / In-Person Meetings](https://docs.recall.ai/docs/adhoc-meetings-in-person-meetings.md)
+- [Desktop Recording SDK Audio-Only Recording](https://docs.recall.ai/docs/audio-only.md)
+- [Additional Configurations](https://docs.recall.ai/docs/specialized-configurations.md)
+- [Desktop Recording SDK Supported Platforms](https://docs.recall.ai/docs/support.md): Listed are the current supported platforms and localization support
+- [Making a bot automatically leave a meeting](https://docs.recall.ai/docs/automatic-leaving-behavior.md): Control when your bot should automatically leave calls.
+- [Detecting Other Bots & Automatically Leaving](https://docs.recall.ai/docs/bot-detection.md): Configure your bots to automatically leave when only bots are left on a meeting.
+- [Bot Overview](https://docs.recall.ai/docs/bot-overview.md): Learn about what a bot is, details around customizing bots, and how to access data from the meeting
+- [FAQs: Bot Webhooks](https://docs.recall.ai/docs/faq-webhooks.md): Frequently asked questions about Recall.ai status change webhooks
+- [Bot Webhooks](https://docs.recall.ai/docs/bot-status-change-events.md): Use bot webhook events to trigger server logic and create a real-time experience.
+- [Status Change Webhooks: Setup & Verification](https://docs.recall.ai/docs/status-change-webhooks-setup-verification.md): Start receiving and verifying bot status change webhook events.
+- [Bot Sub Codes](https://docs.recall.ai/docs/sub-codes.md)
+- [Testing Webhooks Locally](https://docs.recall.ai/docs/testing-webhooks-locally.md): Test receiving and verifying Bot status event webhooks locally
+- [Creating and scheduling bots](https://docs.recall.ai/docs/creating-and-scheduling-bots.md): Learn how to schedule bots and avoid the 507 error
+- [Debugging Bots](https://docs.recall.ai/docs/debugging-bots.md): Figure out why your bot didn't behave as expected.
+- [Bots FAQ](https://docs.recall.ai/docs/faq.md): Frequently asked questions about bots
+- [Identify Meeting Participants Uniquely](https://docs.recall.ai/docs/identify-meeting-participants-uniquely.md)
+- [Meeting URLs](https://docs.recall.ai/docs/meeting-urls.md)
+- [Quickstart: Record a meeting using a bot](https://docs.recall.ai/docs/quickstart.md): Learn how to send a bot to a meeting and retrieve the recording.
+- [Speaker Timelines](https://docs.recall.ai/docs/speaker-timeline.md): Use speaker timelines to know when participants are speaking.
+- [Video Layouts](https://docs.recall.ai/docs/video-layouts.md): Configure the video layout for your bot's recording.
+- [llms.txt](https://docs.recall.ai/docs/llmstxt.md): Provide context about Recall.ai APIs to your coding agents.
+- [MCP](https://docs.recall.ai/docs/mcp.md)
+- [Webex Bot Setup](https://docs.recall.ai/docs/webex-bot-setup-service-app.md): Follow these to set up Webex bots for your Recall account.
+- [Webex: FAQ](https://docs.recall.ai/docs/webex-faq.md)
+- [Webex Overview](https://docs.recall.ai/docs/webex.md): Send meeting bots to Webex calls.
+- [Go-To Meeting Overview](https://docs.recall.ai/docs/go-to-meeting-overview.md): (Beta) Send bots to Go-To Meeting calls
+- [Bot Login Credentials](https://docs.recall.ai/docs/bot-login-credentials.md)
+- [Google Meet: FAQ](https://docs.recall.ai/docs/google-meet-faq.md): Frequently asked questions about Google Meet bots.
+- [Signed-In Google Meet Bots](https://docs.recall.ai/docs/google-meet-login-getting-started.md): Sign in your Google Meet bots to a Google Account
+- [Google Meet Overview](https://docs.recall.ai/docs/google-meet.md): Google Meet Bots Overview
+- [Google Meet Media API](https://docs.recall.ai/docs/meeting-direct-connect-for-google-meet-media-api.md): Google Meet Media API allows receiving audio and video from a meeting without a bot!
+- [Meeting Direct Connect for Zoom RTMS](https://docs.recall.ai/docs/meeting-direct-connect-for-zoom-rtms.md): Zoom RTMS allows receiving audio, video, and transcripts from a meeting without a bot.
+- [Meeting Direct Connect Overview](https://docs.recall.ai/docs/meeting-direct-connect-overview.md): Record, transcribe, and analyze meetings without bots!
+- [Bypass the Teams Lobby](https://docs.recall.ai/docs/teams-bots-bypass-the-lobby.md): Enable bots to bypass the Microsoft Teams lobby or waiting room.
+- [Setting up Signed-in Bots for Microsoft Teams](https://docs.recall.ai/docs/setting-up-signed-in-bots-for-microsoft-teams.md): How to sign in your bot into a Microsoft teams account
+- [Overview](https://docs.recall.ai/docs/signed-in-teams-bots-overview.md): Sign-In your Teams bots into a Microsoft account.
+- [Microsoft Teams: FAQ](https://docs.recall.ai/docs/microsoft-teams-bots-faq.md): Frequently asked questions: Microsoft Teams bots
+- [Teams Overview](https://docs.recall.ai/docs/microsoft-teams.md): Overview of Microsoft Teams Bots.
+- [Personal vs Business MS Teams](https://docs.recall.ai/docs/personal-vs-business-ms-teams.md)
+- [Slack Huddles FAQ](https://docs.recall.ai/docs/faq-2.md): Frequently asked questions about Slack huddles bots.
+- [Joining Huddles in Non-Member Channels](https://docs.recall.ai/docs/setup-private-channel-support-for-slack-huddles.md)
+- [Slack Huddle Bots Integration Guide](https://docs.recall.ai/docs/slack-huddle-bots-integration-guide.md)
+- [Slack Huddle Bots Overview](https://docs.recall.ai/docs/slack-huddle-bots-overview.md)
+- [Zoom Breakout Rooms (Beta)](https://docs.recall.ai/docs/zoom-breakout-rooms.md): Seamlessly capture conversation data from breakout rooms in Zoom
+- [Zoom OBF](https://docs.recall.ai/docs/zoom-obf.md)
+- [Zoom Signed-in Bots](https://docs.recall.ai/docs/zoom-signed-in-bots.md)
+- [Zoom Skip Waiting Room](https://docs.recall.ai/docs/zoom-skip-waiting-room.md): Allow a bot to skip the waiting room by having the host pre-authorize the bot using a Zoom Join Token for Local Recording
+- [Zoom Webinars & Registration-Required Meetings](https://docs.recall.ai/docs/zoom-webinars.md)
+- [Zoom FAQ](https://docs.recall.ai/docs/zoom-faq.md): Frequently asked questions about Zoom bots.
+- [Zoom Overview](https://docs.recall.ai/docs/zoom-overview.md): Capture transcripts, video, and audio on Zoom using a bot.
+
+## API Reference
+- [Get Usage](https://docs.recall.ai/reference/billing_usage_retrieve.md): Get bot usage statistics  The base rate limit for this endpoint is: - 5 requests per min per workspace
+- [List Bot Screenshots](https://docs.recall.ai/reference/bot_screenshots_list.md): Get a list of all screenshots of the bot  The base rate limit for this endpoint is: - 60 requests per min per workspace
+- [Retrieve Bot Screenshot](https://docs.recall.ai/reference/bot_screenshots_retrieve.md): Get a bot screenshot instance.  The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [Create Bot](https://docs.recall.ai/reference/bot_create.md): Create a new bot.  The base rate limit for this endpoint is: - 120 requests per min per workspace
+- [Delete Bot Media](https://docs.recall.ai/reference/bot_delete_media_create.md): Deletes bot media stored by Recall. This is irreversible.  The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [Delete Scheduled Bot](https://docs.recall.ai/reference/bot_destroy.md): Deletes a bot. This can only be done on scheduled bots that have not yet joined a call.  The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [Remove Bot From Call](https://docs.recall.ai/reference/bot_leave_call_create.md): Removes the bot from the meeting. This is irreversible.  The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [List Bots](https://docs.recall.ai/reference/bot_list.md): Get a list of all bots  The base rate limit for this endpoint is: - 60 requests per min per workspace
+- [Output Audio](https://docs.recall.ai/reference/bot_output_audio_create.md): Causes the bot to output audio.  Note: The bot must be configured with 'automatic_audio_output' enabled in order to use this endpoint.  The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [Output Audio](https://docs.recall.ai/reference/bot_output_audio_destroy.md): Causes the bot to output audio.  Note: The bot must be configured with 'automatic_audio_output' enabled in order to use this endpoint.  The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [Output Media](https://docs.recall.ai/reference/bot_output_media_create.md): Causes the bot to start outputting media.  The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [Output Media](https://docs.recall.ai/reference/bot_output_media_destroy.md): Causes the bot to start outputting media.  The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [Start Screenshare](https://docs.recall.ai/reference/bot_output_screenshare_create.md): Causes the bot to start screensharing.  The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [Start Screenshare](https://docs.recall.ai/reference/bot_output_screenshare_destroy.md): Causes the bot to start screensharing.  The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [Output Video](https://docs.recall.ai/reference/bot_output_video_create.md): Causes the bot to start outputting video.  The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [Output Video](https://docs.recall.ai/reference/bot_output_video_destroy.md): Causes the bot to start outputting video.  The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [Update Scheduled Bot](https://docs.recall.ai/reference/bot_partial_update.md): Update a Scheduled Bot.  The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [Pause Recording](https://docs.recall.ai/reference/bot_pause_recording_create.md): Instructs the bot to pause the current recording.  The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [Pin Participant](https://docs.recall.ai/reference/bot_pin_participant_create.md): Pin or unpin a participant's video. Note: This is only applicable for 'video_separate_h264' streams  The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [Request Recording Permission](https://docs.recall.ai/reference/bot_request_recording_permission_create.md): Zoom Only: Request recording permission from the host.  The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [Resume Recording](https://docs.recall.ai/reference/bot_resume_recording_create.md): Instructs the bot to resume a paused recording.  The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [Retrieve Bot](https://docs.recall.ai/reference/bot_retrieve.md): Get a bot instance.  The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [Send Chat Message](https://docs.recall.ai/reference/bot_send_chat_message_create.md): Causes the bot to send a message in the meeting chat.   The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [Start Recording](https://docs.recall.ai/reference/bot_start_recording_create.md): Instructs the bot to start recording the meeting. This will restart the current recording if one is already in progress.  The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [Stop Recording](https://docs.recall.ai/reference/bot_stop_recording_create.md): Instructs the bot to end the current recording.  The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [Get Calendar Auth Token](https://docs.recall.ai/reference/calendar_authenticate_create.md): Generate an authentication token for calendar APIs, scoped to the user. Each token has an expiry of 1 day from time of creation.  The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [List Calendar Meetings](https://docs.recall.ai/reference/calendar_meetings_list.md): List all calendar meetings for the calendar user.  The base rate limit for this endpoint is: - 120 requests per min per calendar_user
+- [Refresh Calendar Meetings](https://docs.recall.ai/reference/calendar_meetings_refresh_create.md): Resync the calendar meetings for the user.  The base rate limit for this endpoint is: - 120 requests per min per calendar_user
+- [Retrieve Calendar Meeting](https://docs.recall.ai/reference/calendar_meetings_retrieve.md): The base rate limit for this endpoint is: - 120 requests per min per calendar_user
+- [Update Calendar Meeting](https://docs.recall.ai/reference/calendar_meetings_update.md): Use this endpoint to update override_should_record property of the meeting.  The base rate limit for this endpoint is: - 120 requests per min per calendar_user
+- [Delete Calendar User](https://docs.recall.ai/reference/calendar_user_destroy.md): Delete calendar user(+disconnect any connected calendars).  The base rate limit for this endpoint is: - 120 requests per min per calendar_user
+- [Disconnect Calendar Platform](https://docs.recall.ai/reference/calendar_user_disconnect_create.md): Disconnect calendar of specific platform.  The base rate limit for this endpoint is: - 120 requests per min per calendar_user
+- [Get Calendar User](https://docs.recall.ai/reference/calendar_user_retrieve.md): The base rate limit for this endpoint is: - 120 requests per min per calendar_user
+- [Update Recording Preferences](https://docs.recall.ai/reference/calendar_user_update.md): Update the recording preferences for a calendar user.  The base rate limit for this endpoint is: - 120 requests per min per calendar_user
+- [List Calendar Users](https://docs.recall.ai/reference/calendar_users_list.md): List all calendar users created for the account.  The base rate limit for this endpoint is: - 60 requests per min per workspace
+- [Schedule Bot For Calendar Event](https://docs.recall.ai/reference/calendar_events_bot_create.md): Schedule a bot for a calendar event. This endpoint will return the updated calendar event in response.  The base rate limit for this endpoint is: - 600 requests per min per workspace
+- [Schedule Bot For Calendar Event](https://docs.recall.ai/reference/calendar_events_bot_destroy.md): Schedule a bot for a calendar event. This endpoint will return the updated calendar event in response.  The base rate limit for this endpoint is: - 600 requests per min per workspace
+- [List Calendar Events](https://docs.recall.ai/reference/calendar_events_list.md): Get a list of calendar events.  The base rate limit for this endpoint is: - 60 requests per min per workspace
+- [Retrieve Calendar Event](https://docs.recall.ai/reference/calendar_events_retrieve.md): Get a calendar event instance.  The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [Get Access Token](https://docs.recall.ai/reference/calendars_access_token_create.md): Get the OAuth access token for this calendar account.  The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [Create Calendar](https://docs.recall.ai/reference/calendars_create.md): Create a new calendar.  The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [Delete Calendar](https://docs.recall.ai/reference/calendars_destroy.md): Deletes a calendar. This will disconnect the calendar.  The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [List Calendars](https://docs.recall.ai/reference/calendars_list.md): Get a list of calendars.  The base rate limit for this endpoint is: - 60 requests per min per workspace
+- [Update Calendar](https://docs.recall.ai/reference/calendars_partial_update.md): Update an existing calendar.  The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [Retrieve Calendar](https://docs.recall.ai/reference/calendars_retrieve.md): Get a calendar instance.  The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [Create Desktop SDK Upload](https://docs.recall.ai/reference/sdk_upload_create.md): Create a new Desktop SDK upload.  The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [List Desktop SDK Uploads](https://docs.recall.ai/reference/sdk_upload_list.md): Get a list of all Desktop SDK uploads  The base rate limit for this endpoint is: - 60 requests per min per workspace
+- [Retrieve Desktop SDK Upload](https://docs.recall.ai/reference/sdk_upload_retrieve.md): Get a Desktop SDK upload instance.  The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [Create Google Login Group](https://docs.recall.ai/reference/google_login_groups_create.md): Create a new Google Login Group.  The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [Destroy Google Login Group](https://docs.recall.ai/reference/google_login_groups_destroy.md): Deletes an existing Google Login Group.  The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [List Google Login Groups](https://docs.recall.ai/reference/google_login_groups_list.md): Get list of all Google Login Groups.  The base rate limit for this endpoint is: - 60 requests per min per workspace
+- [Partial Update Google Login Group](https://docs.recall.ai/reference/google_login_groups_partial_update.md): Partial Update an existing Google Login Group.  The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [Retrieve Google Login Group](https://docs.recall.ai/reference/google_login_groups_retrieve.md): Get an existing Google Login Group.  The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [Update Google Login Group](https://docs.recall.ai/reference/google_login_groups_update.md): Update an existing Google Login Group.  The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [Create Google Login](https://docs.recall.ai/reference/google_logins_create.md): Create a new Google Login.  The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [Destroy Google Login](https://docs.recall.ai/reference/google_logins_destroy.md): Deletes an existing Google Login.  The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [List Google Logins](https://docs.recall.ai/reference/google_logins_list.md): Get list of all Google Logins.  The base rate limit for this endpoint is: - 60 requests per min per workspace
+- [Partial Update Google Login](https://docs.recall.ai/reference/google_logins_partial_update.md): Partial Update an existing Google Login.  The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [Retrieve Google Login](https://docs.recall.ai/reference/google_logins_retrieve.md): Get an existing Google Login.  The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [Update Google Login](https://docs.recall.ai/reference/google_logins_update.md): Update an existing Google Login.  The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [Create Meeting Direct Connect](https://docs.recall.ai/reference/meeting_direct_connect_create.md): Create a new Meeting Direct Connect  The base rate limit for this endpoint is: - 60 requests per min per workspace
+- [List Meeting Direct Connects](https://docs.recall.ai/reference/meeting_direct_connect_list.md): Get a list of all Meeting Direct Connect  The base rate limit for this endpoint is: - 60 requests per min per workspace
+- [Retrieve Meeting Direct Connect](https://docs.recall.ai/reference/meeting_direct_connect_retrieve.md): Get a Meeting Direct Connect instance  The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [Authentication](https://docs.recall.ai/reference/authentication.md): Start making requests to the Recall API.
+- [API Errors](https://docs.recall.ai/reference/errors.md)
+- [Webhooks](https://docs.recall.ai/reference/webhooks-overview.md): Overview of Recall webhooks.
+- [List Zoom Meeting to OAuth Credential Mappings](https://docs.recall.ai/reference/zoom_meetings_to_credentials_list.md): Get a list of all mappings from Zoom Meeting ID to Zoom OAuth Credential. Recall uses mappings internally to determine which credential to use when automatically fetching join tokens for a meeting. Inspecting these mappings may be helpful when debugging bots that don't automatically record due to being unable to fetch join tokens.  The base rate limit for this endpoint is: - 60 requests per min per workspace
+- [Delete Audio Mixed](https://docs.recall.ai/reference/audio_mixed_destroy.md): The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [List Audio Mixed](https://docs.recall.ai/reference/audio_mixed_list.md): The base rate limit for this endpoint is: - 60 requests per min per workspace
+- [Update Audio Mixed](https://docs.recall.ai/reference/audio_mixed_partial_update.md): The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [Retrieve Audio Mixed](https://docs.recall.ai/reference/audio_mixed_retrieve.md): The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [Delete Audio Separate](https://docs.recall.ai/reference/audio_separate_destroy.md): The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [List Audio Separate](https://docs.recall.ai/reference/audio_separate_list.md): The base rate limit for this endpoint is: - 60 requests per min per workspace
+- [Update Audio Separate](https://docs.recall.ai/reference/audio_separate_partial_update.md): The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [Retrieve Audio Separate](https://docs.recall.ai/reference/audio_separate_retrieve.md): The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [Delete Meeting Metadata](https://docs.recall.ai/reference/meeting_metadata_destroy.md): The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [List Meeting Metadata](https://docs.recall.ai/reference/meeting_metadata_list.md): The base rate limit for this endpoint is: - 60 requests per min per workspace
+- [Update Meeting Metadata](https://docs.recall.ai/reference/meeting_metadata_partial_update.md): The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [Retrieve Meeting Metadata](https://docs.recall.ai/reference/meeting_metadata_retrieve.md): The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [Delete Participant Events](https://docs.recall.ai/reference/participant_events_destroy.md): The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [List Participant Events](https://docs.recall.ai/reference/participant_events_list.md): The base rate limit for this endpoint is: - 60 requests per min per workspace
+- [Update Participant Events](https://docs.recall.ai/reference/participant_events_partial_update.md): The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [Retrieve Participant Events](https://docs.recall.ai/reference/participant_events_retrieve.md): The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [List Realtime Endpoints](https://docs.recall.ai/reference/realtime_endpoint_list.md): The base rate limit for this endpoint is: - 60 requests per min per workspace
+- [Update Realtime Endpoints](https://docs.recall.ai/reference/realtime_endpoint_partial_update.md): The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [Retrieve Realtime Endpoints](https://docs.recall.ai/reference/realtime_endpoint_retrieve.md): The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [Create Async Transcript](https://docs.recall.ai/reference/recording_create_transcript_create.md): The base rate limit for this endpoint is: - 5 requests per min per bot
+- [Delete Recording](https://docs.recall.ai/reference/recording_destroy.md): The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [List Recordings](https://docs.recall.ai/reference/recording_list.md): The base rate limit for this endpoint is: - 60 requests per min per workspace
+- [Update Recording](https://docs.recall.ai/reference/recording_partial_update.md): The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [Retrieve Recording](https://docs.recall.ai/reference/recording_retrieve.md): The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [Delete Transcript](https://docs.recall.ai/reference/transcript_destroy.md): The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [List Transcript](https://docs.recall.ai/reference/transcript_list.md): The base rate limit for this endpoint is: - 60 requests per min per workspace
+- [Update Transcript](https://docs.recall.ai/reference/transcript_partial_update.md): The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [Retrieve Transcript](https://docs.recall.ai/reference/transcript_retrieve.md): The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [Delete Video Mixed](https://docs.recall.ai/reference/video_mixed_destroy.md): The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [List Video Mixed](https://docs.recall.ai/reference/video_mixed_list.md): The base rate limit for this endpoint is: - 60 requests per min per workspace
+- [Update Video Mixed](https://docs.recall.ai/reference/video_mixed_partial_update.md): The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [Retrieve Video Mixed](https://docs.recall.ai/reference/video_mixed_retrieve.md): The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [Delete Video Separate](https://docs.recall.ai/reference/video_separate_destroy.md): The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [List Video Separate](https://docs.recall.ai/reference/video_separate_list.md): The base rate limit for this endpoint is: - 60 requests per min per workspace
+- [Update Video Separate](https://docs.recall.ai/reference/video_separate_partial_update.md): The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [Retrieve Video Separate](https://docs.recall.ai/reference/video_separate_retrieve.md): The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [Create Slack Team](https://docs.recall.ai/reference/slack_teams_create.md): The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [Delete Slack Team](https://docs.recall.ai/reference/slack_teams_destroy.md): The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [List Slack Teams](https://docs.recall.ai/reference/slack_teams_list.md): List all Slack Team Integrations  The base rate limit for this endpoint is: - 60 requests per min per workspace
+- [Create Slack User OAuth Token](https://docs.recall.ai/reference/slack_teams_oauth_tokens_create.md): Create a new Slack user OAuth token for the specified team integration  The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [Delete Slack User OAuth Token](https://docs.recall.ai/reference/slack_teams_oauth_tokens_destroy.md): Delete a Slack user OAuth token by Slack user ID for the specified team integration  The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [List Slack User OAuth Tokens](https://docs.recall.ai/reference/slack_teams_oauth_tokens_list.md): List all Slack user OAuth tokens for the specified team integration  The base rate limit for this endpoint is: - 60 requests per min per workspace
+- [Retrieve Slack User OAuth Token](https://docs.recall.ai/reference/slack_teams_oauth_tokens_retrieve.md): Retrieve a specific Slack user OAuth token by Slack user ID for the specified team integration  The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [Partial Update Slack Team](https://docs.recall.ai/reference/slack_teams_partial_update.md): The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [Retrieve Slack Team](https://docs.recall.ai/reference/slack_teams_retrieve.md): The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [Update Slack Team](https://docs.recall.ai/reference/slack_teams_update.md): Handle updates to the SlackTeamIntegration. If the integration is in INVITED state, transition it to JOINING state.  The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [List Zoom OAuth App Logs](https://docs.recall.ai/reference/zoom_oauth_app_logs_list.md): Get a list of all Zoom OAuth App Logs. Any warnings or errors related to the OAuth App will be logged here, and this can be helpful for debugging.  The base rate limit for this endpoint is: - 60 requests per min per workspace
+- [Create Zoom OAuth App](https://docs.recall.ai/reference/zoom_oauth_apps_create.md): Create a new Zoom OAuth App.  The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [Destroy Zoom OAuth App](https://docs.recall.ai/reference/zoom_oauth_apps_destroy.md): Deletes a Zoom OAuth App.  The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [List Zoom OAuth Apps](https://docs.recall.ai/reference/zoom_oauth_apps_list.md): Get a list of all Zoom OAuth Apps.  The base rate limit for this endpoint is: - 60 requests per min per workspace
+- [Update Zoom OAuth App](https://docs.recall.ai/reference/zoom_oauth_apps_partial_update.md): Update an existing Zoom OAuth App  The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [Retrieve Zoom OAuth App](https://docs.recall.ai/reference/zoom_oauth_apps_retrieve.md): Get a Zoom OAuth App.  The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [List Zoom OAuth Credential Logs](https://docs.recall.ai/reference/zoom_oauth_credential_logs_list.md): Get a list of all Zoom OAuth Credential Logs. Any warnings or errors related to the OAuth Credential will be logged here, and this can be helpful for debugging.  The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [Get Access Token](https://docs.recall.ai/reference/zoom_oauth_credentials_access_token_retrieve.md): Get the access token for these credentials.  The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [Create Zoom OAuth Credential](https://docs.recall.ai/reference/zoom_oauth_credentials_create.md): Create a new Zoom OAuth Credential.  The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [Destroy Zoom OAuth Credential](https://docs.recall.ai/reference/zoom_oauth_credentials_destroy.md): Deletes a Zoom OAuth Credential.  The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [List Zoom OAuth Credentials](https://docs.recall.ai/reference/zoom_oauth_credentials_list.md): Get a list of all Zoom OAuth Credentials  The base rate limit for this endpoint is: - 60 requests per min per workspace
+- [Retrieve Zoom OAuth Credential](https://docs.recall.ai/reference/zoom_oauth_credentials_retrieve.md): Get a Zoom OAuth Credential.  The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [Manually Resync Meetings](https://docs.recall.ai/reference/zoom_oauth_credentials_sync_meetings_create.md): Manually re-sync meetings accessible from these credentials. This operation is asynchronous, and may take some time to complete.Use the `meeting_sync_status` field on the credential object to check status of sync.This is ONLY useful for debugging, and should not be called on a regular basis. Meetings are ordinarily automatically synced.  The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [Manually Revalidate Credential](https://docs.recall.ai/reference/zoom_oauth_credentials_validate_create.md): Manually check the validity of credentials, and re-enable them if they are functional. This can be useful if credentials are disabled due to repeated errors.   The base rate limit for this endpoint is: - 300 requests per min per workspace
+- [List Zoom Meeting to OAuth Credential Mappings](https://docs.recall.ai/reference/zoom_meetings_to_credentials_list.md): Get a list of all mappings from Zoom Meeting ID to Zoom OAuth Credential. Recall uses mappings internally to determine which credential to use when automatically fetching join tokens for a meeting. Inspecting these mappings may be helpful when debugging bots that don't automatically record due to being unable to fetch join tokens.  The base rate limit for this endpoint is: - 60 requests per min per workspace
